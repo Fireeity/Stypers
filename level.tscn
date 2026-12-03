@@ -5,16 +5,24 @@
 [ext_resource type="PackedScene" uid="uid://c2rw7xbs6ur8e" path="res://ship.tscn" id="2_vonw3"]
 [ext_resource type="PackedScene" uid="uid://hjek3gp4ygnf" path="res://camera.tscn" id="3_oi3di"]
 [ext_resource type="PackedScene" uid="uid://bk0nh5n33ar2x" path="res://Enemies/enemy_spawner.tscn" id="5_1ainy"]
+[ext_resource type="PackedScene" uid="uid://bggtwsphgrtag" path="res://test.tscn" id="6_1ainy"]
 
 [node name="Level" type="Node2D" unique_id=1472817160]
 script = ExtResource("1_0b4ue")
 
 [node name="BackgroundNode" parent="." unique_id=128471157 instance=ExtResource("1_u52ul")]
+rotation = 1.5707964
 
-[node name="Ship" parent="." unique_id=986495803 instance=ExtResource("2_vonw3")]
-position = Vector2(0, 550)
+[node name="Ship" parent="." unique_id=986495803 groups=["Player"] instance=ExtResource("2_vonw3")]
+position = Vector2(-570, 0)
 
 [node name="Camera" parent="." unique_id=459139084 instance=ExtResource("3_oi3di")]
 
 [node name="EnemySpawner" parent="." unique_id=528717635 instance=ExtResource("5_1ainy")]
-position = Vector2(0, -550)
+position = Vector2(570, 0)
+
+[node name="Test" parent="." unique_id=539218556 instance=ExtResource("6_1ainy")]
+position = Vector2(559, -305)
+
+[node name="Test" parent="Test" unique_id=1667162705 instance=ExtResource("6_1ainy")]
+position = Vector2(593, 450)

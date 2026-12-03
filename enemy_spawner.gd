@@ -6,6 +6,10 @@ func _on_timer_timeout() -> void:
 	# spawns an enemy
 	var randomenemy = enemy_prefab.pick_random()
 	var enemy = randomenemy.instantiate()
+	var randompos = RandomNumberGenerator.new().randf_range(-250, 250)
+	print(randompos)
+	enemy.global_position = Vector2(0, randompos) # So that enemy will be randomized on Y
+	print(enemy.position)
 	add_child(enemy)
 	print("Time")
 	print(randomenemy)

@@ -3,4 +3,3 @@
 [node name="Camera" type="Node2D" unique_id=459139084]
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=2054549409]
-ignore_rotation = false
